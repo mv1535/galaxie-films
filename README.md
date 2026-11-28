@@ -15,7 +15,7 @@ Pages en ligne :
 
 Ouvrez la page et collez votre clé API TMDB (gratuite, dans les paramètres de votre compte TMDB). La clé reste dans votre navigateur et n’est envoyée qu’à TMDB. Par défaut, la page charge le maximum de titres que TMDB fournit, les plus connus d’abord.
 
-Si un fichier `films.json` (ou `series.json`) se trouve à côté de la page, elle l’affiche sans clé. Pour le créer : chargez les titres avec votre clé, réglez la notoriété minimale, puis cliquez sur « Exporter ». Seuls les titres au-dessus du seuil sont exportés.
+Si un fichier `films.json` (ou `series.json`) se trouve à côté de la page, elle l’affiche sans clé. Quelqu’un qui reçoit ce fichier peut aussi l’ouvrir lui-même : bouton « Importer un fichier » ou glisser-déposer sur la page ; il reste ensuite dans son navigateur. Pour le créer : chargez les titres avec votre clé, réglez la notoriété minimale, puis cliquez sur « Exporter ». Seuls les titres au-dessus du seuil sont exportés.
 
 ## Crédits
 
