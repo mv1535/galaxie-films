@@ -1,6 +1,6 @@
 # Galaxie des films et des séries 1990–2026
 
-Deux cartes 3D où chaque étoile est un film (index.html) ou une série (series.html) sortis entre 1990 et 2026.
+Une carte 3D où chaque étoile est un film ou une série sortis entre 1990 et 2026. Les deux galaxies sont dans le même fichier (index.html) ; le bouton Films / Séries passe de l’une à l’autre.
 
 - **Direction** : les genres TMDB. Un film à plusieurs genres se place entre leurs rayons.
 - **Distance au centre** : l’année, de 1990 au cœur à 2026 au bout du rayon.
@@ -9,11 +9,11 @@ Deux cartes 3D où chaque étoile est un film (index.html) ou une série (series
 
 Pages en ligne :
 - Films : https://mv1535.github.io/galaxie-films/
-- Séries : https://mv1535.github.io/galaxie-films/series.html
+- Séries : https://mv1535.github.io/galaxie-films/#series
 
 ## Utilisation
 
-Ouvrez la page et collez votre clé API TMDB (gratuite, dans les paramètres de votre compte TMDB). La clé reste dans votre navigateur et n’est envoyée qu’à TMDB.
+Ouvrez la page et collez votre clé API TMDB (gratuite, dans les paramètres de votre compte TMDB). La clé reste dans votre navigateur et n’est envoyée qu’à TMDB. Par défaut, la page charge le maximum de titres que TMDB fournit, les plus connus d’abord.
 
 Si un fichier `films.json` (ou `series.json`) se trouve à côté de la page, elle l’affiche sans clé. Pour le créer : chargez les titres avec votre clé, réglez la notoriété minimale, puis cliquez sur « Exporter ». Seuls les titres au-dessus du seuil sont exportés.
 
